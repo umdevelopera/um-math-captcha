@@ -1,0 +1,24 @@
+{
+    "packages": [
+        {
+            "name": "nettraction/math-captcha",
+            "version": "1.0.0",
+            "version_normalized": "1.0.0.0",
+            "source": {
+                "type": "git",
+                "url": "https://github.com/nettraction/Math_Captcha.git",
+                "reference": "master"
+            },
+            "type": "library",
+            "installation-source": "source",
+            "autoload": {
+                "classmap": [
+                    "MathCaptcha.php"
+                ]
+            },
+            "install-path": "../nettraction/math-captcha"
+        }
+    ],
+    "dev": true,
+    "dev-package-names": []
+}

@@ -1,0 +1,120 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Ultimate Member - Math Captcha in Register form\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-12 12:44+0000\n"
+"PO-Revision-Date: 2026-12-12 13:02+0000\n"
+"Last-Translator: First Admin\n"
+"Language-Team: Spanish (Spain)\n"
+"Language: es_ES\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: Loco https://localise.biz/\n"
+"X-Loco-Version: 2.8.11; wp-7.2; php-8.4.28\n"
+"X-Domain: um-math-captcha"
+
+#. Description of the plugin
+msgid "Adds the Math Captcha field to the registration form."
+msgstr "Añade el campo de CAPTCHA matemático al formulario de registro."
+
+#: includes/admin/class-site-health.php:46
+#: includes/admin/templates/form/register.php:21
+msgid "Display on this form"
+msgstr "Mostrar en este formulario"
+
+#: includes/admin/templates/form/register.php:73
+msgid "Documentation"
+msgstr "Documentación"
+
+#: includes/admin/class-plugin.php:38
+msgid "Find free and paid extensions for Ultimate Members on"
+msgstr "Encuentra extensiones gratuitas y de pago para Ultimate Member en"
+
+#: includes/admin/templates/form/register.php:72
+msgid "For a description of this feature, see"
+msgstr "Para obtener una descripción de esta funcionalidad, consulta"
+
+#: includes/admin/class-site-health.php:49
+#: includes/admin/templates/form/register.php:49
+msgid "Help Text"
+msgstr "Texto de ayuda"
+
+#: includes/admin/templates/form/register.php:73
+msgid "here"
+msgstr "aquí"
+
+#. Author URI of the plugin
+msgid "https://github.com/umdevelopera"
+msgstr ""
+
+#. URI of the plugin
+msgid "https://github.com/umdevelopera/um-math-captcha"
+msgstr ""
+
+#: includes/class-form.php:142
+msgid "Incorrect answer. Please try again."
+msgstr "Respuesta incorrecta. Por favor, inténtalo de nuevo."
+
+#: includes/admin/class-site-health.php:47
+#: includes/admin/templates/form/register.php:31
+msgid "Label"
+msgstr "Etiqueta"
+
+#: includes/admin/templates/form/register.php:32
+#: includes/admin/templates/form/register.php:41
+msgid "Leave blank to use the default text."
+msgstr "Déjalo en blanco para usar el texto predeterminado."
+
+#: includes/class-builtin.php:42 includes/admin/class-metabox.php:49
+#: includes/admin/class-site-health.php:53
+msgid "Math Captcha"
+msgstr "Captcha Matemático"
+
+#: includes/class-form.php:137
+msgid "Math Captcha is required."
+msgstr "Captcha Matemático es obligatorio."
+
+#: includes/admin/class-site-health.php:41
+#: includes/admin/templates/form/register.php:25
+msgid "No"
+msgstr "No"
+
+#: includes/admin/class-site-health.php:48
+#: includes/admin/templates/form/register.php:40
+msgid "Placeholder"
+msgstr "Texto de marcador de posición"
+
+#: includes/class-builtin.php:43 includes/admin/templates/form/register.php:34
+msgid "Solve this simple Math: "
+msgstr "Resuelve esta sencilla operación matemática:"
+
+#. %s - plugin name.
+#: um-math-captcha.php:48
+#, php-format
+msgid ""
+"The <strong>%s</strong> extension requires the Ultimate Member plugin to be "
+"activated to work properly. You can download it <a href=\"https://wordpress."
+"org/plugins/ultimate-member\">here</a>"
+msgstr ""
+"La extensión <strong>%s</strong> requiere que el plugin Ultimate Member esté "
+"activado para funcionar correctamente. Puedes descargarlo <a href=\"https:"
+"//wordpress.org/plugins/ultimate-member\">aquí</a>"
+
+#. Name of the plugin
+msgid "Ultimate Member - Math Captcha"
+msgstr ""
+
+#. Author of the plugin
+msgid "umdevelopera"
+msgstr ""
+
+#: includes/admin/class-site-health.php:40
+#: includes/admin/templates/form/register.php:24
+msgid "Yes"
+msgstr "Sí"
+
+#: includes/class-builtin.php:44 includes/admin/templates/form/register.php:43
+msgid "Your answer..."
+msgstr "Tu respuesta…"

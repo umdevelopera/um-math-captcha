@@ -3,7 +3,7 @@ msgstr ""
 "Project-Id-Version: Ultimate Member - Math Captcha in Register form\n"
 "Report-Msgid-Bugs-To: \n"
 "POT-Creation-Date: 2023-10-28 21:51+0000\n"
-"PO-Revision-Date: 2023-10-29 12:14+0000\n"
+"PO-Revision-Date: 2026-12-12 12:55+0000\n"
 "Last-Translator: Denis Baran\n"
 "Language-Team: German\n"
 "Language: de_DE\n"
@@ -21,6 +21,34 @@ msgstr ""
 msgid "Adds the Math Captcha field to the registration form."
 msgstr "Fügt dem Registrierungsformular das Mathe-Captcha-Feld hinzu."
 
+#: includes/admin/class-site-health.php:46
+#: includes/admin/templates/form/register.php:21
+msgid "Display on this form"
+msgstr "In diesem Formular anzeigen"
+
+#: includes/admin/templates/form/register.php:73
+msgid "Documentation"
+msgstr "Dokumentation"
+
+#: includes/admin/class-plugin.php:38
+msgid "Find free and paid extensions for Ultimate Members on"
+msgstr ""
+"Kostenlose und kostenpflichtige Erweiterungen für Ultimate Member finden Sie "
+"unter"
+
+#: includes/admin/templates/form/register.php:72
+msgid "For a description of this feature, see"
+msgstr "Eine Beschreibung dieser Funktion finden Sie unter"
+
+#: includes/admin/class-site-health.php:49
+#: includes/admin/templates/form/register.php:49
+msgid "Help Text"
+msgstr "Hilfetext"
+
+#: includes/admin/templates/form/register.php:73
+msgid "here"
+msgstr "hier"
+
 #. Author URI of the plugin
 msgid "https://github.com/umdevelopera"
 msgstr ""
@@ -29,20 +57,45 @@ msgstr ""
 msgid "https://github.com/umdevelopera/um-math-captcha"
 msgstr ""
 
-#: includes/class-um-math-captcha.php:117
+#: includes/class-form.php:142
 msgid "Incorrect answer. Please try again."
 msgstr "Falsche Antwort. Bitte nochmal versuchen!"
 
-#: includes/class-um-math-captcha.php:115
+#: includes/admin/class-site-health.php:47
+#: includes/admin/templates/form/register.php:31
+msgid "Label"
+msgstr "Beschriftung"
+
+#: includes/admin/templates/form/register.php:32
+#: includes/admin/templates/form/register.php:41
+msgid "Leave blank to use the default text."
+msgstr "Lassen Sie das Feld leer, um den Standardtext zu verwenden."
+
+#: includes/class-builtin.php:42 includes/admin/class-metabox.php:49
+#: includes/admin/class-site-health.php:53
+msgid "Math Captcha"
+msgstr "Mathe-Captcha"
+
+#: includes/class-form.php:137
 msgid "Math Captcha is required."
 msgstr "Mathe-Captcha ist erforderlich."
 
-#: includes/class-um-math-captcha.php:79
+#: includes/admin/class-site-health.php:41
+#: includes/admin/templates/form/register.php:25
+msgid "No"
+msgstr "Nein"
+
+#: includes/admin/class-site-health.php:48
+#: includes/admin/templates/form/register.php:40
+msgid "Placeholder"
+msgstr "Platzhalter"
+
+#: includes/class-builtin.php:43 includes/admin/templates/form/register.php:34
 msgid "Solve this simple Math: "
 msgstr "Lösen Sie diese einfache Rechnung: "
 
 #. %s - plugin name.
-#: um-math-captcha.php:46
+#: um-math-captcha.php:48
 #, php-format
 msgid ""
 "The <strong>%s</strong> extension requires the Ultimate Member plugin to be "
@@ -61,6 +114,11 @@ msgstr ""
 msgid "umdevelopera"
 msgstr ""
 
-#: includes/class-um-math-captcha.php:82
+#: includes/admin/class-site-health.php:40
+#: includes/admin/templates/form/register.php:24
+msgid "Yes"
+msgstr "Ja"
+
+#: includes/class-builtin.php:44 includes/admin/templates/form/register.php:43
 msgid "Your answer..."
 msgstr "Ihre Antwort..."

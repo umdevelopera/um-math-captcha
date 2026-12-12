@@ -1,0 +1,50 @@
+{
+	"type": "project",
+	"name": "umdevelopera/um-math-captcha",
+	"description": "Adds the Math Captcha field to the registration form",
+	"keywords": ["wordpress", "plugin", "ulrimate-member", "math-captcha"],
+	"homepage": "https://github.com/umdevelopera/um-math-captcha",
+	"readme": "https://github.com/umdevelopera/um-math-captcha/blob/main/README.md",
+	"license": "GPL-3.0-or-later",
+	"authors": [
+		{
+			"name": "UM developer Alex",
+			"email": "umdevelopera@gmail.com",
+			"homepage": "https://github.com/umdevelopera",
+			"role": "Developer"
+		},
+		{
+			"name": "Mykyta Synelnikov ",
+			"email": "nsinelnikov.work@gmail.com",
+			"homepage": "https://github.com/nikitasinelnikov",
+			"role": "Developer"
+		}
+	],
+	"source": {
+		"type": "git",
+		"url": "https://github.com/umdevelopera/um-math-captcha.git",
+		"reference": "1.2.0"
+	},
+	"require": {
+		"nettraction/math-captcha": "1.0.0"
+	},
+	"repositories": [
+		{
+			"type": "package",
+			"package": {
+				"name": "nettraction/math-captcha",
+				"version": "1.0.0",
+				"source": {
+					"type": "git",
+					"url": "https://github.com/nettraction/Math_Captcha.git",
+					"reference": "master"
+				},
+				"autoload": {
+					"classmap": ["MathCaptcha.php"]
+				}
+			}
+		}
+	],
+	"version": "1.2.0",
+	"time": "2026-12-12"
+}

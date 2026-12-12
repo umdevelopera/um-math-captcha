@@ -1,0 +1,4 @@
+[submodule "vendor/nettraction/math-captcha"]
+	path = vendor/nettraction/math-captcha
+	url = https://github.com/nettraction/Math_Captcha.git
+	branch = master
